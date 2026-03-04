@@ -1,0 +1,25 @@
+inicio
+Uo1234
+uo123456
+
+a@uniovi.es
+a.1.2@uniovi.com
+
+*
+/
+()
+var1
+var_1
+Var54jg6575fjjgfj_2hjghj568568yh
+"Hola mundo"
+"Hola 54 mundo"
+"Hola 67 mundo"
+56767
+567567.5675
+-346346
++646
+-34.6
++667.0
+//COMENTARIO
+//comentario con numeros 2749234 y simbolos ++-- (*)
+fin

@@ -1,0 +1,28 @@
+CONFIGURACIÓN ECLIPSE AMD:
+
+1. importar zip del campus
+
+2. IMPORTAR ARCHIVOS .launch 
+{
+	click derecho proyecto
+		import
+			run/debug
+				launch
+					browse
+						(en el espacio de trabajo selecciono la carpeta del proyecto)
+							finish
+
+	DEBERÍAN DE DESAPARECER LOS ARCHIVOS .launch DE ECLIPSE
+}
+
+3. HACER QUE EL ECLIPSE REFRESQUE AUTOMATICAMENTE
+
+{
+
+window
+	preferences
+			escribo "hook"
+					Workspace
+							marco la opcion "Refresh using hooks or polling"
+
+	CADA VEZ QUE SE CAMBIE DE WORKSPACE SE TIENE QUE HACER

@@ -1,0 +1,14 @@
+// Programa de ejemplo
+inicio
+	coefA := -52;
+	b := 22.75;
+	denominador := 1 - coefA;
+	imprime 'El resultado final es ';
+	imprime b/denominador;
+fin
+
+192.168.250.3
+192.168.255.255
+192.168.2.3
+192.168.160.0
+195.68.8976.54
